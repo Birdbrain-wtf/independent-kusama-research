@@ -7,15 +7,39 @@
     "budget_per_cycle": 400000,
     "budget_per_cycle_before_ref_568": 250000,
     "cycle_length_days": 30.4,
-    "active_monthly_by_rank": {"1": 833.33, "2": 1666.67, "3": 6666.67, "4": 10000, "5": 13333.33, "6_and_above": 16666.67},
-    "passive_monthly_by_rank": {"1": 416.67, "2": 416.67, "3_and_above": 833.33},
+    "active_monthly_by_rank": {
+      "1": 833.33,
+      "2": 1666.67,
+      "3": 6666.67,
+      "4": 10000,
+      "5": 13333.33,
+      "6_and_above": 16666.67
+    },
+    "passive_monthly_by_rank": {
+      "1": 416.67,
+      "2": 416.67,
+      "3_and_above": 833.33
+    },
     "source": "fellowshipCore.params, fellowshipSalary.status; passive rates set by Polkadot Ref 1931"
   },
-  "members": {"total": 101, "active": 79},
+  "members": {
+    "total": 101,
+    "active": 79
+  },
   "paid_per_cycle_us_dollars": {
-    "2025-11": 127917, "2025-12": 129167, "2026-01": 130000, "2026-02": 130833, "2026-03": 131667,
-    "2026-04": 147500, "2026-05": 153333, "2026-06": 153333, "2026-07": 150833, "2026-08": 171667,
-    "2026-09": 187500, "2026-10": 35833, "2026-11": 27500,
+    "2025-11": 127917,
+    "2025-12": 129167,
+    "2026-01": 130000,
+    "2026-02": 130833,
+    "2026-03": 131667,
+    "2026-04": 147500,
+    "2026-05": 153333,
+    "2026-06": 153333,
+    "2026-07": 150833,
+    "2026-08": 171667,
+    "2026-09": 187500,
+    "2026-10": 35833,
+    "2026-11": 27500,
     "2026-12_cycle_33_in_progress": 66250,
     "method": "Sum of fellowshipSalary Paid events per cycle. Amounts before cycle 29 use 6 decimals, later ones 18"
   },
@@ -28,7 +52,11 @@
   },
   "funding": {
     "salary_account": "13w7NdvSR1Af8xsQTArDtZmVvjE8XhWNdL4yed3iFHrUNCnS (Polkadot Asset Hub)",
-    "balance_on_2026-12-09": {"HOLLAR": 177308.41, "USDT": 27468.33, "DOT": 1.1},
+    "balance_on_2026-12-09": {
+      "HOLLAR": 177308.41,
+      "USDT": 27468.33,
+      "DOT": 1.1
+    },
     "history": [
       "Polkadot Ref 231 first funded the account in USDT",
       "Fellowship Ref 526: 500,000 DOT (about US$640,000) from the Fellowship sub-treasury into HOLLAR, half to the salary account",
@@ -40,7 +68,7 @@
     "kusama_contribution": "None found. Subsquare search of Kusama referenda, spends and bounties for fellowship salary returns nothing. Every payment comes from Polkadot's treasury via the Fellowship's own accounts"
   },
   "open_questions": [
-    "Why October and November 2026 paid 15 to 20% of the months before. 62 claimants show status attempted for the current cycle. Ref 1940's cancellation and a short account fit, but we haven't confirmed it",
+    "Who employs the members who stopped claiming, and so who now carries that cost. Likely Parity for many, not checked",
     "How much of the Fellowship's work is for Kusama. Commit counts (E5) say 9 of 151 runtime commits touched only Kusama and 88 touched Kusama and other chains. Commits are not effort"
   ],
   "sources": [
@@ -50,5 +78,18 @@
     "https://collectives.subsquare.io/fellowship/referenda/566",
     "https://collectives.subsquare.io/fellowship/referenda/568",
     "https://collectives.subsquare.io/fellowship/referenda/636"
-  ]
+  ],
+  "why_payouts_fell": {
+    "finding": "From October 2026 members in full-time employment can't draw an active salary. Payouts fell from about US$188,000 a cycle in September to US$28,000 to US$36,000 in October and November. The work didn't stop being done, so the cost moved to whoever employs those members",
+    "rule": "Evaluations PR 354, merged 6 October 2026, ratified on chain by Fellowship Ref 636. Active salary needs a named subsystem and a monthly report, members need a sponsoring Fellow",
+    "chain_check": "Cycle 33 so far: US$58,333 registered plus US$7,917 paid unregistered. Claimant status attempted is the normal state after a payout, not a failure. Many members' last active cycle is 30 or 31, so they stopped claiming when the rule came in",
+    "annualised_after_rule": {
+      "oct_nov_2026": 380213,
+      "cycle_33_so_far": 795436
+    },
+    "sources": [
+      "https://github.com/polkadot-fellows/Evaluations/pull/354",
+      "https://collectives.subsquare.io/fellowship/referenda/636"
+    ]
+  }
 }

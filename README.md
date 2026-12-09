@@ -97,7 +97,7 @@ node scripts/model.mjs --ksm_price=2.46 --issuance=4 --cores=8 --team_size=2 --e
 node scripts/model.mjs --write    # regenerates model-output.md
 ```
 
-The model has no dependencies. To read the chain yourself, run `npm install` in `scripts/`, then `node chain-baseline.mjs 3.49 kusama`, `node commission-spread.mjs 3.49 10233` and `node operators.mjs kusama`. To repeat the commit count, clone [`polkadot-fellows/runtimes`](https://github.com/polkadot-fellows/runtimes) and run `bash scripts/runtime-commits.sh <path to the clone>`.
+The model has no dependencies. To read the chain yourself, run `npm install` in `scripts/`, then `node chain-baseline.mjs 3.49 kusama`, `node commission-spread.mjs 3.49 10233` and `node operators.mjs kusama`. To repeat the commit count, clone [`polkadot-fellows/runtimes`](https://github.com/polkadot-fellows/runtimes) and run `bash scripts/runtime-commits.sh <path to the clone>`. To see whether the dated figures from 9 December 2026 still hold, run `node refresh-check.mjs`: it re-reads the treasury, the collator and RPC bounties and the Fellowship's salary account and flags anything that moved more than 10%.
 
 ## Give input
 

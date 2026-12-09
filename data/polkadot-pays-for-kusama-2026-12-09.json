@@ -1,0 +1,32 @@
+{
+  "read_on": "2026-12-09",
+  "what": "Work Polkadot's treasury paid for in the year to 9 December 2026 that Kusama also uses, and what Kusama itself used to pay for the same work",
+  "method": "Every Polkadot referendum executed in the 400 days to 9 December 2026 (refs 1768 to 1974, Subsquare), titles read by hand. Kept only spends where the work demonstrably serves Kusama: a Kusama deployment we use, Kusama in the scope text, or Kusama chain packages in the code. Full cost shown, not a Kusama share. Most of these tools serve 20 or more chains",
+  "polkadot_pays_and_kusama_uses": [
+    {"work": "Technical Fellowship salaries", "us_dollars_a_year": 1548925, "base_rate": 2156183, "high": 3525000, "why_it_serves_kusama": "Maintains polkadot-fellows/runtimes, which holds Kusama's relay and system runtimes", "source": "data/fellowship-2026-12-09.json"},
+    {"work": "OpenSquare: Subsquare, Statescan, dotreasury, off-chain voting, 2026", "us_dollars_a_year": 216000, "why_it_serves_kusama": "Deployed for over 20 chains including kusama.subsquare.io, the governance front-end this research reads, and Statescan's Kusama explorer", "source": "https://polkadot.subsquare.io/referenda/1860"},
+    {"work": "Polkadot-API maintenance, March 2026 to February 2027", "us_dollars_a_year": 202759, "why_it_serves_kusama": "Ships chain packages for Kusama's relay, Asset Hub, Bridge Hub, Coretime, People and Encointer", "source": "https://polkadot.subsquare.io/referenda/1856"},
+    {"work": "Polkadot-API feature development", "us_dollars_one_off": 92726, "why_it_serves_kusama": "Same library", "source": "https://polkadot.subsquare.io/referenda/1874"},
+    {"work": "ParaSpell XCM tools, 12 months", "us_dollars_a_year": 57600, "why_it_serves_kusama": "Supports Kusama chains and the Polkadot to Kusama bridge", "source": "https://polkadot.subsquare.io/referenda/1916"}
+  ],
+  "totals_us_dollars_a_year": {
+    "low_paid_last_year": 2025284,
+    "base_fellowship_at_aug_sep_rate": 2632542,
+    "high_fellowship_at_ref_1940_need_plus_one_off": 4094085
+  },
+  "kusama_used_to_pay": [
+    {"work": "Subsquare, dotreasury and Statescan maintenance", "last_kusama_referendum": "164, executed May 2023", "source": "https://kusama.subsquare.io/referenda/164"},
+    {"work": "Polkassembly maintenance", "last_kusama_referendum": "200, executed June 2023", "source": "https://kusama.subsquare.io/referenda/200"},
+    {"work": "ParaSpell XCM tools", "last_kusama_referendum": "485, executed January 2025", "source": "https://kusama.subsquare.io/referenda/485"}
+  ],
+  "left_out": [
+    "Polkadot Staking Dashboard, US$66,000 for six months (Ref 1831), and ReactiveDOT, US$24,750 (Ref 1800). Not checked for Kusama support",
+    "Paseo testnet operations (Refs 1885, 1919). Polkadot's test network, not shown to carry Kusama runtimes",
+    "Parity's own engineering on polkadot-sdk, Polkadot-JS and Westend. Paid from Parity's budget, not a treasury, so no public figure",
+    "Web3 Foundation programmes. Not measured"
+  ],
+  "security_cover": {
+    "finding": "No general security bounty found on either network in the year. Polkadot's Assurance Legion (bounty 22) closed by Ref 1899 in May 2026. The only live one found is Snowbridge's, Ref 1882, which covers the Ethereum bridge only. Kusama's own bridge security bounty (#27) was cancelled",
+    "scope": "Titles of executed referenda on both networks in the year, and Kusama bounties. Not a search of off-chain programmes such as Parity's own bug bounty"
+  }
+}
