@@ -1,0 +1,209 @@
+{
+  "read": "2026-12-09",
+  "status": "References for three lines: the block explorer (M15), audits (M7) and the bridge to Polkadot (B8). Read from Subsquare, Kusama Bridge Hub, Statescan and Kraken. Other people's prices for their own scope unless said otherwise",
+  "explorer": {
+    "kusama_today": {
+      "supplier": "Subscan",
+      "usd_year_2026": 229152,
+      "usd_2025_q3_q4": 141624,
+      "usd_year_at_2025_q4_rate": 283248,
+      "sources": [
+        "https://kusama.subsquare.io/referenda/653",
+        "https://kusama.subsquare.io/referenda/652"
+      ]
+    },
+    "polkadot_same_supplier": {
+      "usd_year_2026": 238740,
+      "note": "Same relay chain line, US$10,000 a month, as Kusama. Polkadot's licence adds Collectives and People",
+      "source": "https://polkadot.subsquare.io/referenda/1906"
+    },
+    "westend_same_supplier": {
+      "usd_year_2026": 35244,
+      "note": "Five chains on standard tiers at a 40% discount: US$1,699 a month list for up to 1 TB, US$799 for up to 500 GB",
+      "source": "https://polkadot.subsquare.io/referenda/1907"
+    },
+    "list_tiers_usd_month": {
+      "basic_up_to_500gb": 799,
+      "advanced_up_to_1tb": 1699,
+      "note": "Kusama's chain data in Q3 2025: relay chain 4,236.90 GB, Asset Hub 341.96, Bridge Hub 313.12, Coretime 93.14, People 88.89 (Ref 652). Only the relay chain is above the standard tiers"
+    },
+    "open_source_alternative": {
+      "supplier": "Statescan (OpenSquare), open source at https://github.com/opensquare-network/statescan-v2",
+      "live_on_9_december_2026": "kusama.statescan.io and assethub-kusama.statescan.io answer, and its Kusama API returned block 36,445,707",
+      "servers_usd_month": 304,
+      "servers_scope": "13 servers and a 2.3 TB volume for relay chains and system parachains (Polkadot Ref 1813)",
+      "full_ask_usd": 44381,
+      "full_ask_months": 9,
+      "full_ask_usd_year": 59175,
+      "full_ask_scope": "Servers, maintenance and five developer days a month, April to December 2025",
+      "outcome": "Polkadot Ref 1813 was rejected. The previous 18 months (Ref 1455, 67,051 USDT) were paid. Kusama last funded Statescan in 2023 (Ref 164, US$71,718 for subsquare, dotreasury and statescan together)",
+      "sources": [
+        "https://polkadot.subsquare.io/referenda/1813",
+        "https://polkadot.subsquare.io/referenda/1455",
+        "https://kusama.subsquare.io/referenda/164"
+      ]
+    },
+    "what_differs": "Subscan sells traces, an API that many wallets and tools call, and a support contract. Statescan shows blocks, accounts, assets and governance. Whether Kusama needs the extras, and who else pays for the API, is not measured here"
+  },
+  "audit": {
+    "source": "Child bounties of Polkadot bounty #22, the Polkadot Assurance Legion, whose titles name the audit. DOT converted at Kraken's daily close on the day each child bounty was created, so the US$ figures are approximate",
+    "audits": [
+      {
+        "paid": "2024-10-11",
+        "child_bounty": 2424,
+        "title": "audit-continuous-peaq-srl-2409",
+        "dot": 18000.0,
+        "dot_usd_close": null,
+        "usd": null
+      },
+      {
+        "paid": "2024-10-15",
+        "child_bounty": 2427,
+        "title": "audit-hydration-pashov-2410",
+        "dot": 6511.0,
+        "dot_usd_close": null,
+        "usd": null
+      },
+      {
+        "paid": "2024-11-15",
+        "child_bounty": 2661,
+        "title": "audit-zeitgeist-oak-2410",
+        "dot": 14814.0,
+        "dot_usd_close": null,
+        "usd": null
+      },
+      {
+        "paid": "2024-11-15",
+        "child_bounty": 2662,
+        "title": "audit-astar-srl-2411",
+        "dot": 2023.2,
+        "dot_usd_close": null,
+        "usd": null
+      },
+      {
+        "paid": "2024-12-06",
+        "child_bounty": 2838,
+        "title": "audit-moonbeam-srlabs-2411",
+        "dot": 16480.0,
+        "dot_usd_close": null,
+        "usd": null
+      },
+      {
+        "paid": "2025-04-30",
+        "child_bounty": 3936,
+        "title": "dotpal-cg-microsr25519-audit",
+        "dot": 9508.0,
+        "dot_usd_close": 4.0714,
+        "usd": 38711
+      },
+      {
+        "paid": "2025-07-03",
+        "child_bounty": 14,
+        "title": "2507-Guvenkaya-Virto-Audit",
+        "dot": 2918.9,
+        "dot_usd_close": 3.5359,
+        "usd": 10321
+      },
+      {
+        "paid": "2025-08-15",
+        "child_bounty": 22,
+        "title": "Audit-Xcavate-SRLabs-2508",
+        "dot": 17523.4,
+        "dot_usd_close": 3.9001,
+        "usd": 68343
+      },
+      {
+        "paid": "2025-08-15",
+        "child_bounty": 23,
+        "title": "Audit-Moonbeam-SRLabs-2508",
+        "dot": 23364.5,
+        "dot_usd_close": 3.9001,
+        "usd": 91124
+      },
+      {
+        "paid": "2025-08-15",
+        "child_bounty": 24,
+        "title": "Audit-Neuro-SRLabs-2508",
+        "dot": 2628.4,
+        "dot_usd_close": 3.9001,
+        "usd": 10251
+      },
+      {
+        "paid": "2025-09-22",
+        "child_bounty": 31,
+        "title": "Audit-Bifrost-Beosin-2509",
+        "dot": 3219.8,
+        "dot_usd_close": 4.0374,
+        "usd": 13000
+      },
+      {
+        "paid": "2025-09-22",
+        "child_bounty": 32,
+        "title": "Audit-SC-Bifrost-Beosin-2509",
+        "dot": 503.1,
+        "dot_usd_close": 4.0374,
+        "usd": 2031
+      },
+      {
+        "paid": "2025-11-27",
+        "child_bounty": 50,
+        "title": "Audit-Acurast-Monethic-2511",
+        "dot": 3333.3,
+        "dot_usd_close": 2.3365,
+        "usd": 7788
+      },
+      {
+        "paid": "2026-01-28",
+        "child_bounty": 71,
+        "title": "Audit-Moonbeam-SRLabs-2601",
+        "dot": 51308.9,
+        "dot_usd_close": 1.8682,
+        "usd": 95855
+      }
+    ],
+    "usd_with_price": {
+      "count": 9,
+      "median": 13000,
+      "min": 2031,
+      "max": 95855,
+      "note": "Runtime and smart-contract audits for parachains. The largest are full runtime reviews by SRLabs"
+    },
+    "pal_spending": {
+      "2024_h1_audits_dot": 154413,
+      "2024_h2_audits_dot": 84262,
+      "2025_q1_audits_dot": 19663,
+      "2025_q2_audits_dot": 32793,
+      "source": "https://polkadot.subsquare.io/referenda/1640"
+    },
+    "pal_closed": "Polkadot Ref 1899 closed bounty #22 on 29 May 2026 and returned about 387,000 DOT. Neither network has a standing audit fund now",
+    "kusama": "We found no Kusama treasury spend for an audit of Kusama's own runtime code. Its only audit spend in the last year was for one application (Ref 667, US$39,330)"
+  },
+  "bridge_to_polkadot": {
+    "read_at": "Kusama Bridge Hub block 9,634,348, spec 2,007,001",
+    "messages": {
+      "kusama_to_polkadot_total": 4133,
+      "polkadot_to_kusama_total": 3017,
+      "kusama_to_polkadot_year_to_9_dec_2026": 1680,
+      "polkadot_to_kusama_year_to_9_dec_2026": 1320,
+      "note": "Lane 0x00000001. About eight messages a day in both directions together"
+    },
+    "relayers": {
+      "accounts_seen": 2,
+      "registered": 0,
+      "unclaimed_rewards_ksm": 3.24,
+      "identity": "Neither relayer account has an on-chain identity",
+      "note": "Relayers are paid from fees users attach to messages. At this volume that does not pay for a server, so whoever runs them carries the cost"
+    },
+    "kusama_treasury_spend": {
+      "last_12_months_ksm": 0,
+      "one_off": "333 KSM in 2025 to seed Asset Hub liquidity for bridge fee swaps (Ref 503)",
+      "security_bounty": "Kusama's mirror bridge security bounty (#27, 5,102 KSM, US$250,000 at March 2024 prices) was cancelled. Polkadot's mirror (#44) is active with 30,581 DOT"
+    },
+    "for_an_independent_kusama": "Today Kusama pays nothing for the bridge. Someone it cannot name runs the relayer and Polkadot funds the security bounty. Running it alone would mean a relayer for each direction and a share of the security budget",
+    "sources": [
+      "https://kusama.subsquare.io/treasury/bounties/27",
+      "https://polkadot.subsquare.io/treasury/bounties/44",
+      "https://kusama.subsquare.io/referenda/503"
+    ]
+  }
+}
