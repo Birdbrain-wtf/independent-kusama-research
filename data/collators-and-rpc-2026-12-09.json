@@ -1,0 +1,109 @@
+{
+  "read": "2026-12-09",
+  "status": "What Kusama pays today for system-chain collators and public RPC, from the two treasury bounties that fund them. Read from Subsquare and Kusama Asset Hub. This is the current shape (network shape A, separately funded collators and RPC), not a design for an independent Kusama.",
+  "collators": {
+    "bounty": "Kusama bounty #20, System Parachains Collator Bounty",
+    "bounty_url": "https://kusama.subsquare.io/treasury/bounties/20",
+    "latest_top_up": {
+      "referendum": 659,
+      "url": "https://kusama.subsquare.io/referenda/659",
+      "state": "Executed",
+      "covers": "July 2026 to January 2027, seven months",
+      "request_usd": 60725,
+      "request_ksm": 17262.70,
+      "ksm_price_usd": 3.5177,
+      "ksm_price_basis": "EMA7 on 1 September 2026"
+    },
+    "programme": {
+      "funded_collators": 30,
+      "chains": "Asset Hub, Bridge Hub, People, Coretime, Encointer",
+      "collator_fee_usd_month": 250,
+      "collator_fee_note": "A ceiling. Each payment is scaled by the share of blocks the collator produced against the best performer, so most months pay a little under it",
+      "curators": 3,
+      "curator_fee_usd_month_each": 250,
+      "hosting_and_infrastructure_usd_month": 425,
+      "excluded": "Permissionless collators, staking rewards, tool development, a separate coordinator fee",
+      "ceiling_usd_month": 8675,
+      "ceiling_usd_year": 104100
+    },
+    "paid": {
+      "source": "Child bounties of bounty #20, titles state KSM and US$ per payment",
+      "2026-10": {
+        "usd": 8036.97,
+        "ksm": 2399.0963,
+        "by_line_usd": { "asset_hub_8": 1956.63, "bridge_hub_8": 1716.53, "people_8": 1816.16, "coretime_4": 991.27, "encointer_2": 381.38, "curators_3": 750.00, "infrastructure": 425.00 }
+      },
+      "2026-11": {
+        "usd": 8285.68,
+        "ksm": 3295.1741,
+        "by_line_usd": { "asset_hub_8": 1970.10, "bridge_hub_8": 1847.77, "people_8": 1884.49, "coretime_4": 983.49, "encointer_2": 424.83, "curators_3": 750.00, "infrastructure": 425.00 }
+      },
+      "note": "September 2026 is left out. The invulnerable set was being changed (Kusama referendum 666) and more collators were paid part-months"
+    },
+    "balance": {
+      "account": "F3opxRbN5ZbjJNU513biNemEwi2QDYNACcNqzU68jHWZos2",
+      "chain": "Kusama Asset Hub",
+      "block": 24843138,
+      "free_ksm": 9186.4605,
+      "note": "At US$2.1594 this is about US$19,840, a little over two months at the ceiling. The fees are fixed in US$, so the KSM runway shortens as the price falls"
+    },
+    "context": "Kusama had 54 collator slots on 4 November 2026 (collator-slots-2026-11-04.json). This bounty funds 30 of them"
+  },
+  "rpc": {
+    "bounty": "Kusama bounty #25, Public RPCs for Relay and System Chains",
+    "bounty_url": "https://kusama.subsquare.io/treasury/bounties/25",
+    "latest_top_up": {
+      "referendum": 700,
+      "url": "https://kusama.subsquare.io/referenda/700",
+      "state": "Deciding on 9 December 2026, no votes",
+      "covers": "Tender 5 shortfall for November and December 2026, plus Tender 6 for January to June 2027",
+      "request_ksm": 10422.85,
+      "ksm_price_usd": 2.1594,
+      "ksm_price_basis": "Kraken KSM/USD seven-day EMA through 7 December 2026",
+      "funding_document": "https://docs.google.com/document/d/1jkDNAwzCPioO_jv7pPrkoqOPHbN4AiiwZ-q4C2ZpV1g/edit"
+    },
+    "slots": "Seven: relay chain 2, Asset Hub 1, Bridge Hub 1, Coretime 1, Encointer 1, People 1",
+    "monthly_usd": {
+      "source": "Tender 5 payout ledger, carried forward as the Tender 6 estimate until awards are published",
+      "relay_chain_2_slots": 1066.39,
+      "asset_hub": 97.00,
+      "bridge_hub": 57.00,
+      "coretime": 57.00,
+      "people": 57.00,
+      "encointer": 57.00,
+      "providers": 1391.39,
+      "curators": 1100.00,
+      "monitoring": 0,
+      "total": 2491.39
+    },
+    "year_usd": 29896.68,
+    "request_arithmetic": {
+      "nov_dec_ksm": 2307.4836,
+      "balance_applied_ksm": -544.2293,
+      "shortfall_ksm": 1763.2543,
+      "jan_jun_ksm": 6922.4507,
+      "net_ksm": 8685.7049,
+      "reserve_20pc_ksm": 1737.1410,
+      "request_ksm": 10422.85,
+      "checked": "Recomputed on 2026-12-09, matches"
+    },
+    "balance": {
+      "account": "F3opxRbN5ZbjJNU513biNfgLCSosSjAznoSgGRWrn8p28ZB",
+      "chain": "Kusama Asset Hub",
+      "block": 24843138,
+      "free_ksm": 544.2293
+    }
+  },
+  "together": {
+    "usd_year_paid_october_annualised": 126340,
+    "usd_year_paid_november_annualised": 129325,
+    "usd_year_at_ceilings": 133997,
+    "note": "Collators at the paid rate or ceiling, plus RPC at US$2,491.39 a month. Roughly 30 to 40 KSM-denominated payments a month, all fixed in US$"
+  },
+  "open": [
+    "Curators take US$1,850 of about US$10,800 a month across both bounties. Is that the right share for administration?",
+    "The relay chain takes 77% of the RPC provider budget at about US$533 a slot, against US$97 for Asset Hub, where most traffic should now go. Are the relay slots archive nodes?",
+    "The RPC request adds a 20% price reserve to months already delivered",
+    "Under a metanode design (shape B) validators would collate Asset Hub and People and serve RPC. How much of these two budgets would that replace?"
+  ]
+}
