@@ -1,0 +1,54 @@
+{
+  "read_on": "2026-12-09",
+  "chain": "Polkadot Collectives (wss://polkadot-collectives-rpc.polkadot.io) and Polkadot Asset Hub",
+  "what": "Technical Fellowship salaries: who pays, how much was paid, and whether Kusama contributes",
+  "salary_parameters": {
+    "asset": "HOLLAR since Fellowship Ref 568, USDT before. Both read as US$ here",
+    "budget_per_cycle": 400000,
+    "budget_per_cycle_before_ref_568": 250000,
+    "cycle_length_days": 30.4,
+    "active_monthly_by_rank": {"1": 833.33, "2": 1666.67, "3": 6666.67, "4": 10000, "5": 13333.33, "6_and_above": 16666.67},
+    "passive_monthly_by_rank": {"1": 416.67, "2": 416.67, "3_and_above": 833.33},
+    "source": "fellowshipCore.params, fellowshipSalary.status; passive rates set by Polkadot Ref 1931"
+  },
+  "members": {"total": 101, "active": 79},
+  "paid_per_cycle_us_dollars": {
+    "2025-11": 127917, "2025-12": 129167, "2026-01": 130000, "2026-02": 130833, "2026-03": 131667,
+    "2026-04": 147500, "2026-05": 153333, "2026-06": 153333, "2026-07": 150833, "2026-08": 171667,
+    "2026-09": 187500, "2026-10": 35833, "2026-11": 27500,
+    "2026-12_cycle_33_in_progress": 66250,
+    "method": "Sum of fellowshipSalary Paid events per cycle. Amounts before cycle 29 use 6 decimals, later ones 18"
+  },
+  "totals": {
+    "last_13_cycles": 1677083,
+    "annualised_last_13_cycles": 1548925,
+    "run_rate_aug_sep_2026_annualised": 2156183,
+    "projected_12_month_need_ref_1940": 3525000,
+    "ceiling_if_every_member_active": 3560000
+  },
+  "funding": {
+    "salary_account": "13w7NdvSR1Af8xsQTArDtZmVvjE8XhWNdL4yed3iFHrUNCnS (Polkadot Asset Hub)",
+    "balance_on_2026-12-09": {"HOLLAR": 177308.41, "USDT": 27468.33, "DOT": 1.1},
+    "history": [
+      "Polkadot Ref 231 first funded the account in USDT",
+      "Fellowship Ref 526: 500,000 DOT (about US$640,000) from the Fellowship sub-treasury into HOLLAR, half to the salary account",
+      "Fellowship Ref 566: 500,000 DOT (about US$440,000) into HOLLAR, all to the salary account",
+      "Fellowship Ref 568: salary asset changed to HOLLAR, budget raised to 400,000 a cycle",
+      "Polkadot Ref 1940: 4,800,000 DOT over 12 months for salaries from October 2026, US$3,525,000 projected need. Cancelled",
+      "Fellowship Ref 636: remark ratifying updated retention and salary expectations (Evaluations PR 354)"
+    ],
+    "kusama_contribution": "None found. Subsquare search of Kusama referenda, spends and bounties for fellowship salary returns nothing. Every payment comes from Polkadot's treasury via the Fellowship's own accounts"
+  },
+  "open_questions": [
+    "Why October and November 2026 paid 15 to 20% of the months before. 62 claimants show status attempted for the current cycle. Ref 1940's cancellation and a short account fit, but we haven't confirmed it",
+    "How much of the Fellowship's work is for Kusama. Commit counts (E5) say 9 of 151 runtime commits touched only Kusama and 88 touched Kusama and other chains. Commits are not effort"
+  ],
+  "sources": [
+    "https://polkadot.subsquare.io/referenda/1931",
+    "https://polkadot.subsquare.io/referenda/1940",
+    "https://collectives.subsquare.io/fellowship/referenda/526",
+    "https://collectives.subsquare.io/fellowship/referenda/566",
+    "https://collectives.subsquare.io/fellowship/referenda/568",
+    "https://collectives.subsquare.io/fellowship/referenda/636"
+  ]
+}
