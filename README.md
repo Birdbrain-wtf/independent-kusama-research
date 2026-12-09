@@ -58,7 +58,7 @@ JAM Prime has gaps too. [Its US$4.32m](https://github.com/sdfinst/publications/b
 | [`budget-table.csv`](budget-table.csv) | The comparison to fill in, mostly empty so far |
 | [`operating-models.csv`](operating-models.csv) | Separate fleets, metanodes, consolidation and native services side by side |
 | [`survey-v1.md`](survey-v1.md) | Validator cost survey |
-| [`data/`](data/) | Chain, price, commit, parachain and operator reads from 4, 5 and 13 November 2026 |
+| [`data/`](data/) | Chain, price, commit, parachain and operator reads from November 2026, and treasury, coretime, collator, RPC and payment-currency reads from 9 December 2026 |
 
 Where a claim has no public source, the file says "none found". Tell us if you can do better.
 
