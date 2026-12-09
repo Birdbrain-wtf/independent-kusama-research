@@ -1,0 +1,154 @@
+{
+  "read": "2026-12-09",
+  "status": "Measured from Kusama Asset Hub, Kusama Coretime and Subsquare. What the Kusama treasury holds, what it receives, what it approved in the last 12 months and what coretime sales bring in. Today's arrangement, not a design.",
+  "ksm_price_usd": 2.1185,
+  "ksm_price_source": "CoinGecko daily close, 9 December 2026",
+  "treasury": {
+    "account": "F3opxRbN5ZbjJNU511Kj2TLuzFcDq9BGduA9TgiECafpg29",
+    "chain": "Kusama Asset Hub",
+    "block": 24843739,
+    "free_ksm": 1026053.4,
+    "usd_at_price": 2173694,
+    "stablecoins": "None. USDT (asset 1984) and USDC (asset 1337) balances are empty",
+    "relay_chain_leftover_ksm": 25.76,
+    "not_counted": "KSM already sitting in bounty accounts, for example 9,186.46 in #20 and 544.23 in #25, is committed and not in the free balance"
+  },
+  "inflow": {
+    "source": "staking.EraPaid on Kusama Asset Hub at block 24,835,037 (era 10,373). Eras are six hours, four a day, checked across 41 eras",
+    "per_era_ksm": {
+      "validators": 910.04,
+      "treasury_remainder": 409.4
+    },
+    "validator_payout_last_8_eras_ksm": [
+      910.04,
+      917.71,
+      917.37,
+      909.24,
+      909.24,
+      910.06,
+      915.12,
+      914.97
+    ],
+    "treasury_ksm_year": 597722,
+    "treasury_usd_year_at_price": 1266275,
+    "validators_ksm_year": 1328657,
+    "check": "Total issuance rose 53,296.51 KSM over 10.43 days to 19,277,931.21, about 1.87m KSM a year or 9.7% of supply. Validators take about two thirds and the treasury about one third. One era's remainder is annualised here, so the treasury figure moves with staking participation",
+    "fees_and_other": "Transaction fees, slashes and other treasury income are not counted"
+  },
+  "approved_last_12_months": {
+    "window": "Referenda approved 9 December 2025 to 9 December 2026 that move treasury funds. Approval dates, not payment dates: some pay in instalments and some cover months before the window",
+    "spends": [
+      {
+        "referendum": 643,
+        "url": "https://kusama.subsquare.io/referenda/643",
+        "approved": "2026-04-03",
+        "kind": "running",
+        "what": "System-chain collators, bounty #20 top-up: December 2025 arrears and January to December 2026",
+        "ksm": 26796.47,
+        "usd_stated": 120316.14
+      },
+      {
+        "referendum": 650,
+        "url": "https://kusama.subsquare.io/referenda/650",
+        "approved": "2026-06-04",
+        "kind": "running",
+        "what": "Public RPC, bounty #25: three months of Tender 4 arrears and Tender 5",
+        "ksm": 12664.0,
+        "usd_stated": 65724
+      },
+      {
+        "referendum": 652,
+        "url": "https://kusama.subsquare.io/referenda/652",
+        "approved": "2026-07-02",
+        "kind": "running",
+        "what": "Block explorer (Subscan), settlement for Q3 and Q4 2025",
+        "ksm": 33852.18,
+        "usd_stated": 141624
+      },
+      {
+        "referendum": 653,
+        "url": "https://kusama.subsquare.io/referenda/653",
+        "approved": "2026-07-02",
+        "kind": "running",
+        "what": "Block explorer (Subscan), 2026 licence in 12 monthly milestones",
+        "ksm": 55128.3,
+        "usd_stated": 229152
+      },
+      {
+        "referendum": 659,
+        "url": "https://kusama.subsquare.io/referenda/659",
+        "approved": "2026-09-18",
+        "kind": "running",
+        "what": "System-chain collators, bounty #20 second top-up, July 2026 to January 2027",
+        "ksm": 17262.7,
+        "usd_stated": 60725
+      },
+      {
+        "referendum": 631,
+        "url": "https://kusama.subsquare.io/referenda/631",
+        "approved": "2026-02-07",
+        "kind": "project",
+        "what": "Privacy protocol development, bounty #32 top-up",
+        "ksm": 10698.63,
+        "usd_stated": 75129
+      },
+      {
+        "referendum": 667,
+        "url": "https://kusama.subsquare.io/referenda/667",
+        "approved": "2026-10-16",
+        "kind": "project",
+        "what": "Security audit of that privacy protocol",
+        "ksm": 9523.0,
+        "usd_stated": 39330
+      },
+      {
+        "referendum": 638,
+        "url": "https://kusama.subsquare.io/referenda/638",
+        "approved": "2026-03-22",
+        "kind": "project",
+        "what": "Team funding for a payments project, six instalments",
+        "ksm": 15024.73,
+        "usd_stated": 72000
+      }
+    ],
+    "running_costs": {
+      "ksm": 145703.65,
+      "usd_stated": 617541.14
+    },
+    "projects": {
+      "ksm": 35246.36,
+      "usd_stated": 186459
+    },
+    "total": {
+      "ksm": 180950.01,
+      "usd_stated": 804000.14
+    },
+    "share_of_one_years_treasury_inflow": 0.303,
+    "pending": "Ref 700, 10,422.85 KSM for public RPC, was deciding on 9 December 2026 and is not counted"
+  },
+  "explorer": {
+    "what": "Subscan's 2026 licence for Kusama relay chain, traces, Asset Hub, Coretime, Bridge Hub and People explorers",
+    "usd_year_cap": 229152,
+    "usd_month": "18,096 January to June, 20,096 July to December once Asset Hub traces are added",
+    "relay_chain_line": "US$10,000 a month in 2026, down from US$19,063 a month in Q4 2025",
+    "source": "https://kusama.subsquare.io/referenda/653"
+  },
+  "coretime": {
+    "chain": "Kusama Coretime",
+    "spec_version": 2007001,
+    "block": 6584812,
+    "sale_index": 34,
+    "region": "28 days",
+    "cores_offered": 132,
+    "cores_sold_this_sale": 17,
+    "cores_assigned_to_tasks": 16,
+    "end_price_ksm": 1.0,
+    "sellout_price_ksm": 1.6047,
+    "renewal_prices_next_region_ksm": "17 renewals, 1.03 to 1.65 each, 22.65 in all",
+    "income_ksm_year_estimate": 295,
+    "income_usd_year_at_price": 626,
+    "estimate_basis": "This region's renewals carried over 13 regions a year. Fresh purchases at about 1.6 KSM a core would add little",
+    "where_it_goes": "Burned. The broker's OnRevenue is AccumulateForward, which teleports to the relay chain and burns (TeleportAndBurnForwarder in polkadot-fellows/runtimes, pallet live on the chain). It never reaches the treasury, so today it cannot pay any bill here",
+    "source": "scripts/coretime-sale.mjs; https://github.com/polkadot-fellows/runtimes/blob/main/system-parachains/coretime/coretime-kusama/src/coretime.rs"
+  }
+}

@@ -17,11 +17,17 @@ Income is issuance plus outside revenue, and all of it is treated as available f
 - who_runs_it (L6): Effect on cost not yet known
 - engineer_cost (L7): Not in any total. No base. Range is two stated budgets: the engineers keeping Polkadot connected to Ethereum (Snowbridge), before a 20% company margin and called far below market by their authors, and Gossamer's all-in rate for protocol work. Fellowship active rates are US$80,000 to US$200,000 at ranks 3 to 6 and above, but some members are also paid elsewhere, so they may not be a full cost
 - upside (L9): No value and not in any total. It lowers the cash bill and passes a cost to holders, so a total that leaves it out looks cheaper than it is
+- payment_reserve (L10): How much more KSM a US$ budget needed than was funded, over the year to 9 December 2026. 30.8 is the median six-month window and 74.2 the 90th percentile. 20 is the reserve Ref 700 asks for, which would have covered 30% of those windows. The treasury holds only KSM, so every US$ bill carries this today. One year of a falling market, not a forecast
 - collators_and_rpc (M5): What Kusama pays today, measured on 9 December 2026. Collators: bounty #20 funds 30 of the 54 slots at up to US$250 each a month, scaled by blocks produced, plus three curators at US$250 and US$425 hosting, a ceiling of US$8,675 a month. It paid US$8,037 in October and US$8,286 in November. Public RPC: bounty #25 pays US$1,391.39 a month to providers for seven slots and US$1,100 to curators, US$2,491.39 in all (Ref 700). Low and base are October and November paid and annualised, high is both ceilings. Today's shape only (A), so not in any total. Polkadot's references: Ref 1832 asked about US$24,376 a month for its system-chain collators, and a forum post puts its IBP RPC bounty at almost US$300,000 for January 2026, unchecked by us
 - migration_and_merges (M6): Unpriced
 - audit (M7): Unpriced
 - legal_body (M8): The Polkadot Community Foundation's request for its set-up and first year, from 2023, described as close to a bare minimum for a minimal scope. Cayman structure, Polkadot's scope. Not tested for Kusama
 - metanode_hardware (M12): Our desk estimate, not tested by any operator. Polkadot's Run a Metanode spec (updated 29 October 2026, under construction) priced at Hetzner list prices on 27 November 2026. 291 is one AX102 carrying the validator, Asset Hub and People. 403 splits both collators onto one AX42. 626 adds collators for Bridge Hub, Coretime and Encointer at the Asset Hub spec, which the page does not price. Hardware and bandwidth only, every seat costed as if it collates, and the page gives no RPC or light-client load figure. Sits inside Robert Hambrock's US$300-500 and under M9's 1,200
+- treasury_holdings (M13): Free balance of the Kusama treasury on Asset Hub at block 24,843,739 on 9 December 2026, about US$2.17m at US$2.1185. No USDT or USDC. KSM already in bounty accounts is not counted. Not income: what an independent Kusama starts with
+- treasury_inflow (M14): One era's treasury remainder (409.40 KSM, era 10,373) times 1,460 six-hour eras, about US$1.27m a year at US$2.1185. Validators took 910.04 KSM in the same era. Total issuance grows about 1.87m KSM a year, 9.7% of supply. Fees and slashes not counted. Separate from the model's pot, which is the issuance a future Kusama would pay validators
+- explorer (M15): Subscan's 2026 licence for Kusama's relay chain, traces, Asset Hub, Coretime, Bridge Hub and People explorers, capped at US$229,152 in 12 monthly milestones (Ref 653). The relay chain line fell from US$19,063 a month in Q4 2025 to US$10,000. Bigger than collators and public RPC together. Today's shape, not in any total
+- coretime_income (M16): This region's 17 renewals at 1.03 to 1.65 KSM each, 22.65 KSM, carried over 13 regions a year, about US$626. The sale's floor is 1 KSM a core. All of it is burned, not paid to the treasury, so it pays no bill here and E3 stays zero
+- treasury_spend (M17): Treasury spends approved in the year to 9 December 2026: 145,704 KSM (US$617,541 as stated) for collators, public RPC and the block explorer, and 35,246 KSM (US$186,459) for three projects. 30% of one year's treasury inflow. Approval dates, not payment dates. Ref 700 pending and not counted
 
 ## The base run
 
@@ -88,10 +94,25 @@ Stated by other people for their own scope. None has been tested on Kusama, and 
 | Metanode | US$2,000 a month, plus 9,000 DOT a year self-stake incentive | [Design proposal for Polkadot](https://forum.polkadot.network/t/19231) | Operating amount for a [metanode](https://developers.polkadot.com/node-infrastructure/run-a-metanode/): validating, collating two chains and serving RPC, on Polkadot's load. Nothing in it is decided. In the seat table above |
 | Kusama system-chain collators | US$8,037 to US$8,286 a month paid in October and November 2026, ceiling US$8,675 | [Bounty #20](https://kusama.subsquare.io/treasury/bounties/20), topped up by [Ref 659](https://kusama.subsquare.io/referenda/659), [our read of its payouts](data/collators-and-rpc-2026-12-09.json) | 30 of Kusama's 54 collator slots on Asset Hub, Bridge Hub, People, Coretime and Encointer at up to US$250 each, plus US$750 for three curators and US$425 hosting. Today's shape, not in the totals (M5) |
 | Kusama public RPC | US$2,491.39 a month | [Bounty #25](https://kusama.subsquare.io/treasury/bounties/25), [Ref 700](https://kusama.subsquare.io/referenda/700) and [its funding document](https://docs.google.com/document/d/1jkDNAwzCPioO_jv7pPrkoqOPHbN4AiiwZ-q4C2ZpV1g/edit) | Seven slots: US$1,391.39 to providers, of which US$1,066.39 is two relay chain slots, and US$1,100 to curators. Today's shape, not in the totals (M5) |
+| Kusama block explorer | US$229,152 a year, capped | [Ref 653](https://kusama.subsquare.io/referenda/653) | Subscan's 2026 licence for the relay chain, traces, Asset Hub, Coretime, Bridge Hub and People. Bigger than collators and RPC together. Today's shape, not in the totals (M15) |
 | Polkadot system-chain collators | About US$24,376 a month | [Polkadot Ref 1832](https://polkadot.subsquare.io/referenda/1832) | A six-month request for Polkadot's five system chains, about US$0.29m a year. Not in the totals |
 | Polkadot public RPC | Almost US$300,000 in January 2026 | [A forum post on Polkadot's IBP bounty](https://forum.polkadot.network/t/17422) | Polkadot's scale, disputed there and unchecked by us. Not in the totals |
 | Legal body | US$600,000 for set-up and a first year | [Polkadot Community Foundation request, 2023](https://polkadot.polkassembly.io/post/2278) | Minimal scope, Cayman structure. Not in the totals |
 | What a Kusama seat earns today | US$554 a month in staking pay. Commission to the operator: US$161 mean, US$115 median, US$105 median leaving out the 61 seats at 100% | [Our chain read](data/kusama-2026-11-04.json) and [commission spread](data/kusama-commission-spread-2026-11-04.json), 4 November 2026, at that day's US$3.49 | Earnings and not costs, and Kusama pay only, but 700 seats run on it |
+
+## What the treasury has, receives and spends today
+
+Measured on 9 December 2026 at US$2.1185 a KSM, from [the chain and Subsquare](data/treasury-and-income-2026-12-09.json). This is what an independent Kusama would start from. None of it is in the totals above.
+
+| Figure | Value | Note |
+| --- | --- | --- |
+| Treasury holds | 1,026,053 KSM, about US$2.17m | All KSM, no stablecoins (M13) |
+| Treasury receives | About 597,700 KSM a year, about US$1.27m | One era's remainder annualised. Validators get about 1.33m KSM a year beside it (M14) |
+| Treasury approved in the last year | 180,950 KSM | 145,704 KSM for collators, RPC and the explorer, 35,246 KSM for three projects. 30% of a year's inflow (M17) |
+| Running costs paid today | About US$0.36m a year | Collators about US$0.10m, public RPC US$0.03m, explorer US$0.23m (M5, M15) |
+| Coretime income | About 295 KSM a year | Burned, so it pays nothing here (M16) |
+
+Every one of those running costs is priced in US$ and paid in KSM. Over the year to 9 December 2026 a six-month US$ budget funded in KSM needed a median 31% more KSM than it was given, and 74% at the 90th percentile. [How that was measured](data/payment-currency-2026-12-09.json) (L10).
 
 ## Engineering: stated budgets, not a team
 

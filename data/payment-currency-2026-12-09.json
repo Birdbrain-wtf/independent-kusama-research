@@ -1,0 +1,80 @@
+{
+  "read": "2026-12-09",
+  "status": "What it has cost Kusama to fix bills in US$ and pay them in KSM. Measured from two live bounties and one year of prices. One year of a falling market, so the reserve figures describe that year and are not a forecast",
+  "question": "Kusama's treasury holds only KSM. Every running cost it funds is priced in US$. Who carries the gap when KSM moves between a referendum and the payments it funds?",
+  "prices": {
+    "source": "CoinGecko daily closes, https://api.coingecko.com/api/v3/coins/kusama/market_chart?vs_currency=usd&days=365&interval=daily",
+    "from": "2025-12-10",
+    "to": "2026-12-09",
+    "points": 366,
+    "first": 8.5892,
+    "latest": 2.1185,
+    "low": 1.9281,
+    "high": 8.5892
+  },
+  "reserve_needed": {
+    "method": "For every start day, a US$ budget converted to KSM at that day's price and paid in equal monthly amounts at the price 30, 60 ... days later. The figure is how much more KSM the payments needed than was funded. Negative means KSM was left over",
+    "three_month_budget": {
+      "windows": 276,
+      "median_pct": 7.9,
+      "p75_pct": 40.3,
+      "p90_pct": 58.2,
+      "worst_pct": 99.7,
+      "best_pct": -27.3,
+      "share_covered_by_20pct_reserve": 0.61
+    },
+    "six_month_budget": {
+      "windows": 186,
+      "median_pct": 30.8,
+      "p75_pct": 55.7,
+      "p90_pct": 74.2,
+      "worst_pct": 108.9,
+      "best_pct": 5.8,
+      "share_covered_by_20pct_reserve": 0.3
+    }
+  },
+  "seen_in_the_bounties": [
+    {
+      "case": "Collators, bounty #20",
+      "evidence": "Priced at US$7.40 a KSM in a January 2026 draft, US$4.49 when Ref 643 passed in April, US$3.52 for Ref 659 in September. Ref 659 says the falling price cut the runway of Ref 643 and forced an early top-up. On 9 December 9,186 KSM covers about two months at the US$8,675 ceiling",
+      "source": "https://kusama.subsquare.io/referenda/659"
+    },
+    {
+      "case": "Public RPC, bounty #25",
+      "evidence": "October payouts used US$3.35 a KSM, Ref 700 uses US$2.1594 and adds a 20% reserve. Last year a 20% reserve would have covered 30% of six-month windows",
+      "source": "https://kusama.subsquare.io/referenda/700"
+    },
+    {
+      "case": "Polkadot public RPC, same curators",
+      "evidence": "Polkadot's matching request for January to June 2027 is 53,456.04 USDC with no reserve, paid from a USDC bounty",
+      "source": "https://docs.google.com/document/d/1jkDNAwzCPioO_jv7pPrkoqOPHbN4AiiwZ-q4C2ZpV1g/edit"
+    },
+    {
+      "case": "Kusama treasury",
+      "evidence": "1,026,053 KSM and no USDT or USDC on 9 December 2026",
+      "source": "data/treasury-and-income-2026-12-09.json"
+    }
+  ],
+  "options": [
+    {
+      "option": "Pay in KSM with a reserve",
+      "who_carries_it": "The treasury, through repeated top-ups and reserves. Suppliers carry it between payout and sale",
+      "needs": "A reserve rule. Last year's median six-month shortfall was about 31%"
+    },
+    {
+      "option": "Hold some treasury in a US$ stablecoin",
+      "who_carries_it": "The stablecoin's issuer risk, and whoever sells KSM to buy it, once",
+      "needs": "A treasury purchase of a stablecoin, and a decision about which issuer to trust"
+    },
+    {
+      "option": "Pay in dotUSD",
+      "who_carries_it": "Kusama depends on Polkadot's stablecoin and on the bridge between the two networks",
+      "needs": "A route and a decision that an independent Kusama accepts that dependence"
+    },
+    {
+      "option": "Price contracts in KSM",
+      "who_carries_it": "Suppliers, who will ask for more or leave",
+      "needs": "Suppliers willing to take it. No Kusama running cost is priced in KSM today"
+    }
+  ]
+}
